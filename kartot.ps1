@@ -130,7 +130,7 @@ Write-Host ""
 Write-Host "  Avots : $avots" -ForegroundColor DarkGray
 Write-Host "  Merkis: $merkis" -ForegroundColor DarkGray
 Write-Host ""
-Write-Host "  BRINAJUMS: Faili tiks PARVIETO TI (ne kopeti)!" -ForegroundColor DarkYellow
+Write-Host "  BRINAJUMS: Faili tiks PARVIETOTI (ne kopeti)!" -ForegroundColor DarkYellow
 Write-Host ""
 
 $apstiprina = Read-Host "  Turpinat? Ievadi 'j' un spied ENTER"
